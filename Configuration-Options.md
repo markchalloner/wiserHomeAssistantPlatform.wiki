@@ -14,13 +14,13 @@ Select the configure link from the integrations page. This will then show the co
 
 `Hot Water Auto Mode` modifies the way the Auto (Scheduled) mode works. There are 2 options:
 
-* Normal - the functionality is the same as the Wiser app room thermostats. During an `On` schedule the hot water will heat to the target temperature whenever it drops below
-* Once - the hot water will only heat to the target temperature during an `On` schedule once and remain in Idle during that schedule even if the temperature drops below the target
+* Normal - the functionality is the same as the Wiser app room heating. During an `On` schedule the hot water will heat to the target temperature whenever it drops below that target
+* Once - the hot water will heat to the target temperature once during an `On` schedule and remain in Idle for the remainder even if the temperature drops below the target
 
 `Hot Water Heat Mode` modifies the way the Heat (Manual) mode works. There are 2 options:
 
-* Normal - the functionality is the same as the Wiser app, the hot water can either be on (Heat) or off. This has the effect that once the temperature reaches the target the hot water is turned off fully and is not turned on again automatically
-* Override - uses overrides to track Heat mode in Idle vs Off. This allows the hot water heating to be turned on and off but is somewhat incompatible with the Wiser app
+* Normal - the functionality is the same as the Wiser app, the hot water can either be on (HEAT) or off (OFF). This has the effect that once the temperature reaches the target the hot water is turned off fully and is not turned on again automatically
+* Override - uses overrides to track Heat mode in Idle vs Off mode. This allows the hot water heating to be turned on and off but is somewhat incompatible with the Wiser app
 
 `Default Hot Water Target Temperature (°C)` is the temperature at which to turn off the hot water heating on a HA restart.
 
