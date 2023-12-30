@@ -14,7 +14,7 @@ Select the configure link from the integrations page. This will then show the co
 
 `Hot Water Auto Mode` modifies the way the Auto (Scheduled) mode works. There are 2 options:
 
-* Normal - the functionality is the same as the Wiser app room heating. During an `On` schedule the hot water will heat to the target temperature whenever it drops below that target
+* Normal - the functionality is the same as a traditional hot water cylinder thermostat and the Wiser app room heating. During an `On` schedule the hot water will heat to the target temperature whenever it drops below that target
 * Once - the hot water will heat to the target temperature once during an `On` schedule and remain in Idle for the remainder even if the temperature drops below the target
 
 `Hot Water Heat Mode` modifies the way the Heat (Manual) mode works. There are 2 options:
